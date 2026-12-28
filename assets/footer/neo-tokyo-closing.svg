@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="Aditya Maharshi — Neo-Tokyo Closing Horizon">
+  <defs>
+    <linearGradient id="fcBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111722"/>
+    </linearGradient>
+    <linearGradient id="fcSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D6D" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#FF4D6D" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fcClip"><rect width="1200" height="180" rx="10"/></clipPath>
+    <style>
+      .frain { stroke-dasharray: 14 54; animation: fRain 2.9s linear infinite; }
+      @keyframes fRain { from { stroke-dashoffset: 136; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fcClip)">
+    <rect width="1200" height="180" fill="url(#fcBg)"/>
+
+    <!-- Subtle Neo-Tokyo skyline reflection silhouette -->
+    <path d="M 0 180 L 0 144 L 88 144 L 88 128 L 154 128 L 154 148 L 274 148 L 274 132 L 348 132 L 348 152 L 520 152 L 520 138 L 680 138 L 680 152 L 852 152 L 852 126 L 926 126 L 926 146 L 1038 146 L 1038 122 L 1112 122 L 1112 142 L 1200 142 L 1200 180 Z" fill="#090D12" stroke="#1C2331" stroke-width="0.8"/>
+
+    <!-- Drifting cyber-rain -->
+    <g stroke-width="0.8" opacity="0.24">
+      <line x1="180" y1="-10" x2="150" y2="190" stroke="#58A6FF" class="frain"/>
+      <line x1="410" y1="-10" x2="380" y2="190" stroke="#FF4D6D" class="frain"/>
+      <line x1="810" y1="-10" x2="780" y2="190" stroke="#58A6FF" class="frain"/>
+      <line x1="1040" y1="-10" x2="1010" y2="190" stroke="#BC8CFF" class="frain"/>
+    </g>
+
+    <!-- Sweeping vermilion horizon scanline -->
+    <line x1="0" y1="2" x2="1200" y2="2" stroke="#262D3A" stroke-width="0.8"/>
+    <rect x="-320" y="1" width="320" height="2" fill="url(#fcSweep)">
+      <animate attributeName="x" from="-320" to="1200" dur="5.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Corner registration brackets -->
+    <path d="M 16 28 L 16 16 L 28 16 M 1172 16 L 1184 16 L 1184 28 M 16 152 L 16 164 L 28 164 M 1172 164 L 1184 164 L 1184 152" fill="none" stroke="#58A6FF" stroke-width="1" opacity="0.6"/>
+
+    <!-- Geometric AM hanko seal -->
+    <g transform="translate(600, 52)">
+      <rect x="-19" y="-19" width="38" height="38" rx="3" fill="#141922" stroke="#FF4D6D" stroke-width="1.5">
+        <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="-15.5" y="-15.5" width="31" height="31" rx="1.5" fill="none" stroke="#FF4D6D" stroke-width="0.6" stroke-opacity="0.55"/>
+      <text y="5" text-anchor="middle" fill="#FF4D6D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">AM</text>
+    </g>
+
+    <!-- Closing transmission -->
+    <text x="600" y="108" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0.4">Building intelligent systems, reliable backends, and software that solves real problems.</text>
+    <text x="600" y="136" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8">END TRANSMISSION // ADITYA.OS · GITHUB.COM/ADITYA-MAHARSHI</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="178.5" rx="9.25" fill="none" stroke="#262D3A" stroke-width="1"/>
+</svg>

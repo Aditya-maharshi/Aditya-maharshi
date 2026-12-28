@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18" fill="none" role="img" aria-label="Neo-Tokyo Streaming Data Transition">
+  <!-- Hairline -->
+  <line x1="16" y1="9" x2="1184" y2="9" stroke="#262D3A" stroke-width="0.9"/>
+
+  <!-- Low-Opacity Hex & Katakana Micro-Ticks -->
+  <text x="26" y="12" fill="#8B949E" opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.2">0x01 // SYS</text>
+  <text x="1174" y="12" text-anchor="end" fill="#8B949E" opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.2">データ流 // 0xFF</text>
+
+  <!-- Streaming Packet Dots -->
+  <circle cx="140" cy="9" r="2.2" fill="#58A6FF">
+    <animate attributeName="cx" values="140;1040" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="140" cy="9" r="2" fill="#BC8CFF">
+    <animate attributeName="cx" values="140;1040" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="140" cy="9" r="2.2" fill="#FF4D6D">
+    <animate attributeName="cx" values="140;1040" dur="4.2s" begin="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0" dur="4.2s" begin="2.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>

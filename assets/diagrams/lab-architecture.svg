@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="260" viewBox="0 0 560 260" fill="none" role="img" aria-label="LAB // RESEARCH PIPELINE — Systems Architecture Blueprint">
+  <defs>
+    <linearGradient id="labBg" x1="0" y1="0" x2="560" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#141922"/>
+    </linearGradient>
+    <pattern id="labGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#262D3A" stroke-opacity="0.42" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .sig-a { stroke-dasharray: 5 5; animation: sigMove 1.8s linear infinite; }
+      .sig-b { stroke-dasharray: 5 5; animation: sigMove 2.2s linear infinite; }
+      @keyframes sigMove { to { stroke-dashoffset: -20; } }
+    </style>
+  </defs>
+
+  <!-- Base & Grid -->
+  <rect x="0.5" y="0.5" width="559" height="259" rx="10" fill="url(#labBg)" stroke="#262D3A"/>
+  <rect x="1" y="1" width="558" height="258" rx="10" fill="url(#labGrid)"/>
+
+  <!-- Corner Brackets -->
+  <g stroke="#58A6FF" stroke-width="1.4" opacity="0.85">
+    <path d="M 10 22 L 10 10 L 22 10"/>
+    <path d="M 538 10 L 550 10 L 550 22"/>
+    <path d="M 10 238 L 10 250 L 22 250"/>
+    <path d="M 538 250 L 550 250 L 550 238"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="5" height="5" fill="#FF4D6D">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="38" y="24" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">LAB // RESEARCH PIPELINE</text>
+  <text x="536" y="24" text-anchor="end" fill="#8B949E" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1">研究基盤 · SYSTEMS ARCHITECTURE</text>
+  <line x1="24" y1="36" x2="536" y2="36" stroke="#262D3A" stroke-width="0.8"/>
+
+  <!-- Pipeline Row 1: Streaming Ingestion -> Rust/Python Core -->
+  <!-- Node 1: Ingestion -->
+  <g transform="translate(28, 56)">
+    <rect x="0" y="0" width="212" height="68" rx="6" fill="#141922" stroke="#58A6FF" stroke-opacity="0.7"/>
+    <rect x="0" y="10" width="3" height="48" rx="1.5" fill="#58A6FF"/>
+    <text x="14" y="22" fill="#58A6FF" font-family="ui-monospace, monospace" font-size="9" font-weight="700">01 // STREAMING INGESTION</text>
+    <text x="14" y="38" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="10">WebRTC · Webhooks · RPC</text>
+    <text x="14" y="54" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">Backpressure + Bounded Queues</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="240" y1="90" x2="320" y2="90" stroke="#58A6FF" stroke-width="1.5" class="sig-a"/>
+  <circle cx="240" cy="90" r="3" fill="#58A6FF">
+    <animate attributeName="cx" values="240;320" dur="1.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 2: Rust / Python Core -->
+  <g transform="translate(320, 56)">
+    <rect x="0" y="0" width="212" height="68" rx="6" fill="#141922" stroke="#FF4D6D" stroke-opacity="0.75"/>
+    <rect x="0" y="10" width="3" height="48" rx="1.5" fill="#FF4D6D"/>
+    <text x="14" y="22" fill="#FF4D6D" font-family="ui-monospace, monospace" font-size="9" font-weight="700">02 // RUST + PYTHON CORE</text>
+    <text x="14" y="38" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="10">Axum · FastAPI · Tree-sitter</text>
+    <text x="14" y="54" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">Deterministic State + Sandboxing</text>
+  </g>
+
+  <!-- Vertical Connector 2 -> 3 -->
+  <line x1="426" y1="124" x2="426" y2="156" stroke="#BC8CFF" stroke-width="1.5" class="sig-b"/>
+  <circle cx="426" cy="124" r="3" fill="#BC8CFF">
+    <animate attributeName="cy" values="124;156" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 3: LLM / Agent Loop (Bottom Right) -->
+  <g transform="translate(320, 156)">
+    <rect x="0" y="0" width="212" height="68" rx="6" fill="#141922" stroke="#BC8CFF" stroke-opacity="0.75"/>
+    <rect x="0" y="10" width="3" height="48" rx="1.5" fill="#BC8CFF"/>
+    <text x="14" y="22" fill="#BC8CFF" font-family="ui-monospace, monospace" font-size="9" font-weight="700">03 // LLM &amp; AGENT LOOP</text>
+    <text x="14" y="38" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="10">Tool Calling · MCP · Eval</text>
+    <text x="14" y="54" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">Structured Output + Verification</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 (Right to Left) -->
+  <line x1="320" y1="190" x2="240" y2="190" stroke="#58A6FF" stroke-width="1.5" class="sig-a"/>
+  <circle cx="320" cy="190" r="3" fill="#FF4D6D">
+    <animate attributeName="cx" values="320;240" dur="1.9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 4: Persistent Telemetry (Bottom Left) -->
+  <g transform="translate(28, 156)">
+    <rect x="0" y="0" width="212" height="68" rx="6" fill="#141922" stroke="#262D3A"/>
+    <rect x="0" y="10" width="3" height="48" rx="1.5" fill="#58A6FF"/>
+    <text x="14" y="22" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="9" font-weight="700">04 // PERSISTENT TELEMETRY</text>
+    <text x="14" y="38" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="10">PostgreSQL · Redis · Audit</text>
+    <text x="14" y="54" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">Crash Recovery + Replayable Logs</text>
+  </g>
+
+  <!-- Feedback Loop Arrow 4 -> 1 -->
+  <line x1="134" y1="156" x2="134" y2="124" stroke="#262D3A" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <circle cx="134" cy="156" r="2.5" fill="#58A6FF">
+    <animate attributeName="cy" values="156;124" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Footer Status -->
+  <text x="28" y="244" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">CYCLE: INGEST → EXECUTE → REASON → OBSERVE</text>
+  <text x="532" y="244" text-anchor="end" fill="#58A6FF" font-family="ui-monospace, monospace" font-size="8.5">SYS.LAB // ACTIVE</text>
+</svg>

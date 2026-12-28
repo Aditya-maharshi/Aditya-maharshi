@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18" fill="none" role="img" aria-label="Neo-Tokyo Symmetrical Circuit Transition">
+  <defs>
+    <style>
+      .trace-l { stroke-dasharray: 8 10; animation: moveRight 2.2s linear infinite; }
+      .trace-r { stroke-dasharray: 8 10; animation: moveLeft 2.2s linear infinite; }
+      @keyframes moveRight { to { stroke-dashoffset: -36; } }
+      @keyframes moveLeft { to { stroke-dashoffset: 36; } }
+    </style>
+  </defs>
+
+  <!-- Base Structural Hairlines -->
+  <path d="M 16 9 L 440 9 L 452 4 L 584 4" stroke="#262D3A" stroke-width="1"/>
+  <path d="M 1184 9 L 760 9 L 748 4 L 616 4" stroke="#262D3A" stroke-width="1"/>
+  <path d="M 440 9 L 452 14 L 584 14" stroke="#262D3A" stroke-width="0.9"/>
+  <path d="M 760 9 L 748 14 L 616 14" stroke="#262D3A" stroke-width="0.9"/>
+
+  <!-- Converging Cyan & Vermilion Traces -->
+  <path d="M 120 9 L 440 9 L 452 4 L 584 4" stroke="#58A6FF" stroke-width="1.2" opacity="0.85" class="trace-l"/>
+  <path d="M 1080 9 L 760 9 L 748 4 L 616 4" stroke="#FF4D6D" stroke-width="1.2" opacity="0.85" class="trace-r"/>
+
+  <!-- Center Pulsing Core Node -->
+  <polygon points="600,2 608,9 600,16 592,9" fill="#0D1117" stroke="#58A6FF" stroke-width="1.2"/>
+  <circle cx="600" cy="9" r="2.6" fill="#FF4D6D">
+    <animate attributeName="r" values="2;3.6;2" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

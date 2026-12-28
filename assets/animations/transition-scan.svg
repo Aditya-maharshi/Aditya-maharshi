@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18" fill="none" role="img" aria-label="Neo-Tokyo Radar Scanline Transition">
+  <defs>
+    <linearGradient id="scanPulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#58A6FF" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#FF4D6D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF4D6D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Hairline & End Ticks -->
+  <line x1="16" y1="9" x2="1184" y2="9" stroke="#262D3A" stroke-width="1"/>
+  <path d="M 16 4 L 16 14" stroke="#58A6FF" stroke-width="1.2" opacity="0.8"/>
+  <path d="M 1184 4 L 1184 14" stroke="#FF4D6D" stroke-width="1.2" opacity="0.8"/>
+
+  <!-- Sweeping Radar Scanline -->
+  <rect x="-240" y="8" width="240" height="2" rx="1" fill="url(#scanPulse)">
+    <animate attributeName="x" values="-240;1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center Reticle Tick -->
+  <rect x="598" y="6" width="4" height="6" fill="#0D1117" stroke="#58A6FF" stroke-width="1"/>
+</svg>

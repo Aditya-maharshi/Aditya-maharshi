@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="88" viewBox="0 0 240 88" role="img" aria-label="Navigation Rail Header — ADITYA-M // B.TECH CS">
+  <rect width="240" height="88" rx="8" fill="#141922"/>
+  <rect x="0.75" y="0.75" width="238.5" height="86.5" rx="7.25" fill="none" stroke="#262D3A" stroke-width="1"/>
+  <path d="M 8 16 L 8 8 L 16 8 M 224 8 L 232 8 L 232 16 M 8 72 L 8 80 L 16 80 M 224 80 L 232 80 L 232 72" fill="none" stroke="#58A6FF" stroke-width="1" opacity="0.65"/>
+
+  <!-- Pulsing reticle -->
+  <g transform="translate(36, 44)">
+    <circle r="17" fill="none" stroke="#58A6FF" stroke-width="1" stroke-dasharray="10 6" opacity="0.75">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="10" fill="#0D1117" stroke="#262D3A" stroke-width="1"/>
+    <circle r="3.5" fill="#FF4D6D">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="66" y="34" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4">ナビ // NAV</text>
+  <text x="66" y="53" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.8">ADITYA-M</text>
+  <text x="66" y="69" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">// B.TECH CS</text>
+</svg>
