@@ -1,155 +1,136 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Aditya Maharshi — Backend Engineering, Rust, AI &amp; Agentic Systems">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Aditya Maharshi — Backend, Rust, AI &amp; Agentic Systems">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="sumiBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="55%" stop-color="#111927"/>
+      <stop offset="60%" stop-color="#10151E"/>
       <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#58A6FF"/>
-      <stop offset="55%" stop-color="#BC8CFF"/>
+    <linearGradient id="cyanVerm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D6D"/>
+      <stop offset="35%" stop-color="#58A6FF"/>
       <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#58A6FF"/>
-      <stop offset="100%" stop-color="#BC8CFF"/>
-    </linearGradient>
-    <radialGradient id="glowBlue" cx="79%" cy="48%" r="34%">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    <radialGradient id="sunGlow" cx="81%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#FF4D6D" stop-opacity="0.16"/>
+      <stop offset="52%" stop-color="#58A6FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowPurple" cx="88%" cy="76%" r="28%">
-      <stop offset="0%" stop-color="#BC8CFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#BC8CFF" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="bpGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#161B22" stroke-width="1"/>
+    <pattern id="shojiGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#161B22" stroke-width="0.8"/>
     </pattern>
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
       <feMerge>
-        <feMergeNode in="blur"/>
+        <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <style>
-      .stream-a { stroke-dasharray: 12 10; animation: flowA 4.5s linear infinite; }
-      .stream-b { stroke-dasharray: 8 14; animation: flowB 6s linear infinite; }
-      @keyframes flowA { from { stroke-dashoffset: 44; } to { stroke-dashoffset: 0; } }
-      @keyframes flowB { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 44; } }
+      .orb-stream { stroke-dasharray: 10 14; animation: drift 5.5s linear infinite; }
+      @keyframes drift { from { stroke-dashoffset: 48; } to { stroke-dashoffset: 0; } }
     </style>
   </defs>
 
-  <!-- Base canvas & blueprint grid -->
-  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#bpGrid)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#glowBlue)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#glowPurple)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#30363D" stroke-width="1.5"/>
+  <!-- Sumi-ink void + faint shoji grid -->
+  <rect width="1200" height="320" rx="12" fill="url(#sumiBg)"/>
+  <rect width="1200" height="320" rx="12" fill="url(#shojiGrid)"/>
+  <rect width="1200" height="320" rx="12" fill="url(#sunGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="11.25" fill="none" stroke="#262D3A" stroke-width="1"/>
 
-  <!-- Subtle animated circuit data streams -->
-  <g fill="none" stroke-width="1.3" opacity="0.55">
-    <path id="trace1" d="M 64 276 L 520 276 L 552 244 L 770 244" stroke="#30363D"/>
-    <path d="M 64 276 L 520 276 L 552 244 L 770 244" stroke="#58A6FF" class="stream-a" opacity="0.7"/>
-    <path id="trace2" d="M 540 44 L 760 44 L 792 76 L 860 76" stroke="#30363D"/>
-    <path d="M 540 44 L 760 44 L 792 76 L 860 76" stroke="#BC8CFF" class="stream-b" opacity="0.65"/>
+  <!-- Precision corner registration brackets -->
+  <g fill="none" stroke="#58A6FF" stroke-width="1.2" opacity="0.7">
+    <path d="M 18 32 L 18 18 L 32 18"/>
+    <path d="M 1168 18 L 1182 18 L 1182 32"/>
+    <path d="M 18 288 L 18 302 L 32 302"/>
+    <path d="M 1168 302 L 1182 302 L 1182 288"/>
   </g>
 
-  <!-- Moving light pulses along circuit traces -->
-  <circle r="3" fill="#58A6FF" filter="url(#softGlow)">
-    <animateMotion dur="5.2s" repeatCount="indefinite" path="M 64 276 L 520 276 L 552 244 L 770 244"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="5.2s" repeatCount="indefinite"/>
+  <!-- Top-left coordinate & subtle vertical Japanese watermark -->
+  <text x="64" y="42" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2">SYS.01 // PORTFOLIO.NODE</text>
+  <text x="1146" y="72" fill="#E6EDF3" opacity="0.11" font-family="'Yu Gothic UI', 'Hiragino Sans', 'Meiryo', sans-serif" font-size="18" writing-mode="tb" letter-spacing="6">システム工学</text>
+
+  <!-- Ultra-thin horizontal horizon datum & animated data stream -->
+  <line x1="64" y1="268" x2="776" y2="268" stroke="#262D3A" stroke-width="0.8"/>
+  <path d="M 64 268 L 548 268 L 574 242 L 792 242" fill="none" stroke="#58A6FF" stroke-width="1" class="orb-stream" opacity="0.65"/>
+  <circle r="2.6" fill="#FF4D6D" filter="url(#glow)">
+    <animateMotion dur="5.8s" repeatCount="indefinite" path="M 64 268 L 548 268 L 574 242 L 792 242"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="5.8s" repeatCount="indefinite"/>
   </circle>
-  <circle r="2.6" fill="#BC8CFF" filter="url(#softGlow)">
-    <animateMotion dur="4.6s" repeatCount="indefinite" path="M 540 44 L 760 44 L 792 76 L 860 76"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="4.6s" repeatCount="indefinite"/>
-  </circle>
 
-  <!-- Drifting ambient particles -->
-  <g fill="#58A6FF">
-    <circle cx="140" cy="48" r="1.8" opacity="0.4">
-      <animate attributeName="cy" values="54;38;54" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.15;0.65;0.15" dur="7s" repeatCount="indefinite"/>
+  <!-- Slow drifting ember & cyan light particles -->
+  <g>
+    <circle cx="152" cy="64" r="1.5" fill="#FF4D6D" opacity="0.45">
+      <animate attributeName="cy" values="72;52;72" dur="8.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.65;0.15" dur="8.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="420" cy="56" r="1.5" opacity="0.35">
-      <animate attributeName="cy" values="62;44;62" dur="8.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.1;0.55;0.1" dur="8.5s" repeatCount="indefinite"/>
+    <circle cx="486" cy="54" r="1.4" fill="#58A6FF" opacity="0.4">
+      <animate attributeName="cy" values="62;44;62" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.12;0.55;0.12" dur="9s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="670" cy="198" r="1.8" fill="#BC8CFF" opacity="0.35">
-      <animate attributeName="cy" values="206;184;206" dur="6.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.15;0.6;0.15" dur="6.8s" repeatCount="indefinite"/>
+    <circle cx="718" cy="196" r="1.6" fill="#BC8CFF" opacity="0.35">
+      <animate attributeName="cy" values="204;182;204" dur="7.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.5;0.1" dur="7.4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="740" cy="108" r="1.4" opacity="0.4">
-      <animate attributeName="cy" values="116;96;116" dur="7.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.1;0.5;0.1" dur="7.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1142" cy="64" r="1.8" fill="#BC8CFF" opacity="0.4">
-      <animate attributeName="cy" values="72;52;72" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.15;0.6;0.15" dur="8s" repeatCount="indefinite"/>
+    <circle cx="780" cy="86" r="1.4" fill="#FF4D6D" opacity="0.4">
+      <animate attributeName="cy" values="94;76;94" dur="8.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.6;0.15" dur="8.6s" repeatCount="indefinite"/>
     </circle>
   </g>
 
-  <!-- Right-side animated concentric telemetry / systems core rings -->
-  <g transform="translate(970, 160)">
-    <!-- Outer dashed telemetry ring -->
-    <circle r="108" fill="none" stroke="#30363D" stroke-width="1" stroke-dasharray="3 7"/>
+  <!-- Right: Minimalist Cyber Horizon Sun-Ring + precision rotating reticle -->
+  <g transform="translate(966, 160)">
+    <!-- Horizon crosshair hairlines -->
+    <line x1="-132" y1="0" x2="132" y2="0" stroke="#262D3A" stroke-width="0.7"/>
+    <line x1="0" y1="-122" x2="0" y2="122" stroke="#262D3A" stroke-width="0.7"/>
+
+    <!-- Outer reticle ticks -->
     <g>
-      <circle r="96" fill="none" stroke="#58A6FF" stroke-width="1.4" stroke-opacity="0.5" stroke-dasharray="48 22 14 22"/>
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
+      <circle r="106" fill="none" stroke="#262D3A" stroke-width="0.8" stroke-dasharray="2 10"/>
+      <circle r="94" fill="none" stroke="#58A6FF" stroke-width="1.1" stroke-opacity="0.55" stroke-dasharray="44 26 10 26"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="34s" repeatCount="indefinite"/>
     </g>
-    <!-- Middle counter-rotating ring -->
+
+    <!-- Counter-rotating orbital cyan stream -->
     <g>
-      <circle r="72" fill="none" stroke="#BC8CFF" stroke-width="1.6" stroke-opacity="0.6" stroke-dasharray="36 18 10 18"/>
-      <circle cx="72" cy="0" r="3.2" fill="#BC8CFF" filter="url(#softGlow)"/>
-      <circle cx="-72" cy="0" r="2.6" fill="#58A6FF"/>
-      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="20s" repeatCount="indefinite"/>
+      <circle r="68" fill="none" stroke="#58A6FF" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="30 22"/>
+      <circle cx="68" cy="0" r="2.6" fill="#58A6FF" filter="url(#glow)"/>
+      <circle cx="-68" cy="0" r="2.2" fill="#BC8CFF"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite"/>
     </g>
-    <!-- Inner rotating arc -->
-    <g>
-      <circle r="46" fill="none" stroke="url(#ringGrad)" stroke-width="1.8" stroke-dasharray="26 14"/>
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="12s" repeatCount="indefinite"/>
-    </g>
-    <!-- Core hub -->
-    <circle r="26" fill="#161B22" stroke="#30363D" stroke-width="1.4"/>
-    <circle r="10" fill="#58A6FF" opacity="0.22">
-      <animate attributeName="r" values="8;16;8" dur="3.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.35;0.08;0.35" dur="3.4s" repeatCount="indefinite"/>
+
+    <!-- Vermilion sun-ring core -->
+    <circle r="40" fill="#141922" stroke="#262D3A" stroke-width="1"/>
+    <circle r="28" fill="none" stroke="#FF4D6D" stroke-width="1.4" stroke-opacity="0.8">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="3.8s" repeatCount="indefinite"/>
     </circle>
-    <circle r="5" fill="#58A6FF" filter="url(#softGlow)"/>
-
-    <!-- Telemetry labels -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8B949E">
-      <rect x="-152" y="-92" width="66" height="22" rx="4" fill="#161B22" stroke="#30363D"/>
-      <text x="-119" y="-77" text-anchor="middle" fill="#58A6FF">RUST</text>
-
-      <rect x="86" y="-92" width="76" height="22" rx="4" fill="#161B22" stroke="#30363D"/>
-      <text x="124" y="-77" text-anchor="middle" fill="#BC8CFF">AGENTS</text>
-
-      <rect x="-158" y="70" width="76" height="22" rx="4" fill="#161B22" stroke="#30363D"/>
-      <text x="-120" y="85" text-anchor="middle" fill="#E6EDF3">BACKEND</text>
-
-      <rect x="82" y="70" width="80" height="22" rx="4" fill="#161B22" stroke="#30363D"/>
-      <text x="122" y="85" text-anchor="middle" fill="#E6EDF3">SYSTEMS</text>
-    </g>
+    <circle r="14" fill="#FF4D6D" opacity="0.22">
+      <animate attributeName="r" values="10;22;10" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.32;0.05;0.32" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="5.5" fill="#FF4D6D" filter="url(#glow)"/>
   </g>
 
-  <!-- Left typography block -->
-  <rect x="64" y="68" width="64" height="4" rx="2" fill="url(#accentGrad)"/>
-  <text x="64" y="132" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="2.2">ADITYA MAHARSHI</text>
-  <text x="64" y="172" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Backend Engineering · Rust · AI &amp; Agentic Systems</text>
+  <!-- Left typography with authentic Ma (negative space) -->
+  <rect x="64" y="82" width="76" height="2" fill="url(#cyanVerm)"/>
+  <text x="64" y="142" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="5">ADITYA MAHARSHI</text>
+  <text x="64" y="178" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" letter-spacing="2.2">BACKEND · RUST · AI &amp; AGENTIC SYSTEMS</text>
 
-  <!-- Status pills -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
-    <rect x="64" y="202" width="132" height="30" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <circle cx="82" cy="217" r="4" fill="#58A6FF">
-      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
-    </circle>
-    <text x="95" y="221" fill="#E6EDF3">B.Tech CS</text>
+  <!-- Geometric red hanko seal (AM) + minimal status tags -->
+  <g transform="translate(64, 206)">
+    <rect x="0" y="0" width="32" height="32" rx="3" fill="#141922" stroke="#FF4D6D" stroke-width="1.4"/>
+    <rect x="3" y="3" width="26" height="26" rx="1.5" fill="none" stroke="#FF4D6D" stroke-width="0.6" stroke-opacity="0.6"/>
+    <text x="16" y="20.5" text-anchor="middle" fill="#FF4D6D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">AM</text>
 
-    <rect x="208" y="202" width="204" height="30" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <circle cx="226" cy="217" r="4" fill="#BC8CFF">
-      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.1s" repeatCount="indefinite"/>
-    </circle>
-    <text x="239" y="221" fill="#E6EDF3">Distributed Systems</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      <rect x="46" y="3" width="114" height="26" rx="4" fill="#141922" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="60" cy="16" r="3" fill="#58A6FF"/>
+      <text x="72" y="20" fill="#E6EDF3">B.TECH CS</text>
+
+      <rect x="172" y="3" width="184" height="26" rx="4" fill="#141922" stroke="#262D3A" stroke-width="1"/>
+      <circle cx="186" cy="16" r="3" fill="#FF4D6D">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="198" y="20" fill="#E6EDF3">DISTRIBUTED SYS</text>
+    </g>
   </g>
 </svg>

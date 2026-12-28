@@ -1,29 +1,29 @@
 <p align="center">
-  <img src="./assets/banners/hero-cinematic.svg" alt="Aditya Maharshi — Backend Engineering, Rust, AI &amp; Agentic Systems" width="100%" />
+  <img src="./assets/banners/hero-cinematic.svg" alt="Aditya Maharshi — Backend, Rust, AI &amp; Agentic Systems" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/animations/typing-intro.svg" alt="Building intelligent systems · Engineering scalable applications · Learning by building" width="88%" />
+  <img src="./assets/animations/typing-intro.svg" alt="SYS terminal — Building intelligent systems" width="88%" />
 </p>
 
 <p align="center">
   <img src="./assets/animations/divider-pulse.svg" alt="" width="100%" />
 </p>
 
-### About Me
+### `01 // ABOUT`
 
 <table>
   <tr>
-    <td width="60%" valign="middle">
+    <td width="58%" valign="middle">
       <p>
-        I am a <strong>B.Tech Computer Science</strong> student focused on <strong>Backend Engineering</strong>, <strong>Rust Development</strong>, <strong>AI &amp; Generative AI</strong>, <strong>Agentic Systems</strong>, <strong>Distributed Systems</strong>, and <strong>Software Architecture</strong>.
+        <strong>B.Tech Computer Science</strong> student focused on <strong>Backend Engineering</strong>, <strong>Rust Development</strong>, <strong>AI &amp; Generative AI</strong>, <strong>Agentic Systems</strong>, <strong>Distributed Systems</strong>, and <strong>Software Architecture</strong>.
       </p>
       <p>
-        I enjoy designing low-latency backend services, real-time voice and multi-agent pipelines, and full-stack analytical tools with clean engineering foundations.
+        Designing low-latency services, real-time voice and multi-agent pipelines, and full-stack analytical tools with restrained, disciplined engineering foundations.
       </p>
     </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="./assets/illustrations/about-systems.svg" alt="Systems Architecture — Rust &amp; Backends, AI &amp; Agents, Distributed Data" width="100%" />
+    <td width="42%" align="center" valign="middle">
+      <img src="./assets/illustrations/about-systems.svg" alt="01 // Architecture — Rust Core, AI Agents, Distributed Data" width="100%" />
     </td>
   </tr>
 </table>
@@ -32,15 +32,15 @@
   <img src="./assets/animations/divider-pulse.svg" alt="" width="100%" />
 </p>
 
-### Technology Stack
+### `02 // STACK`
 
 #### Core Working Stack
 
 | Domain | Technologies |
 | :--- | :--- |
 | **Languages** | <img src="https://skillicons.dev/icons?i=rust,py,ts,js&theme=dark" height="32" alt="Rust, Python, TypeScript, JavaScript" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="32" alt="Node.js" /> &nbsp; ![Axum](https://img.shields.io/badge/Axum-161B22?style=flat-square&logoColor=58A6FF&labelColor=0D1117) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logoColor=58A6FF&labelColor=0D1117) ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logoColor=E6EDF3&labelColor=0D1117) |
-| **AI Engineering** | ![LLM APIs](https://img.shields.io/badge/LLM_APIs-161B22?style=flat-square&color=58A6FF&labelColor=0D1117) ![AI Agents](https://img.shields.io/badge/AI_Agents-161B22?style=flat-square&color=BC8CFF&labelColor=0D1117) ![MCP](https://img.shields.io/badge/MCP-161B22?style=flat-square&color=58A6FF&labelColor=0D1117) ![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=flat-square&color=BC8CFF&labelColor=0D1117) |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="32" alt="Node.js" /> &nbsp; ![Axum](https://img.shields.io/badge/Axum-141922?style=flat-square&logoColor=58A6FF&labelColor=0D1117) ![FastAPI](https://img.shields.io/badge/FastAPI-141922?style=flat-square&logoColor=58A6FF&labelColor=0D1117) ![Next.js](https://img.shields.io/badge/Next.js-141922?style=flat-square&logoColor=E6EDF3&labelColor=0D1117) |
+| **AI Engineering** | ![LLM APIs](https://img.shields.io/badge/LLM_APIs-141922?style=flat-square&color=58A6FF&labelColor=0D1117) ![AI Agents](https://img.shields.io/badge/AI_Agents-141922?style=flat-square&color=FF4D6D&labelColor=0D1117) ![MCP](https://img.shields.io/badge/MCP-141922?style=flat-square&color=58A6FF&labelColor=0D1117) ![PyTorch](https://img.shields.io/badge/PyTorch-141922?style=flat-square&color=BC8CFF&labelColor=0D1117) |
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" height="32" alt="PostgreSQL, Redis" /> |
 | **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,linux,docker,githubactions&theme=dark" height="32" alt="Git, GitHub, Linux, Docker, GitHub Actions" /> |
 
@@ -49,19 +49,19 @@
 | Domain | Technologies |
 | :--- | :--- |
 | **Backend & Data** | <img src="https://skillicons.dev/icons?i=express,mongodb&theme=dark" height="32" alt="Express, MongoDB" /> |
-| **AI Patterns** | ![RAG](https://img.shields.io/badge/RAG-161B22?style=flat-square&color=BC8CFF&labelColor=0D1117) ![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=flat-square&color=58A6FF&labelColor=0D1117) |
+| **AI Patterns** | ![RAG](https://img.shields.io/badge/RAG-141922?style=flat-square&color=FF4D6D&labelColor=0D1117) ![LangGraph](https://img.shields.io/badge/LangGraph-141922?style=flat-square&color=58A6FF&labelColor=0D1117) |
 
 <p align="center">
   <img src="./assets/animations/divider-pulse.svg" alt="" width="100%" />
 </p>
 
-### Featured Projects
+### `03 // FEATURED SYSTEMS`
 
 <table>
   <tr>
     <td width="52%" valign="middle">
       <a href="https://github.com/Aditya-maharshi/aura">
-        <img src="./assets/illustrations/project-aura.svg" alt="Aura — Real-Time Voice AI Pipeline" width="100%" />
+        <img src="./assets/illustrations/project-aura.svg" alt="PRJ.01 // AURA — Real-Time Voice AI Pipeline" width="100%" />
       </a>
     </td>
     <td width="48%" valign="middle">
@@ -74,7 +74,7 @@
   <tr>
     <td width="52%" valign="middle">
       <a href="https://github.com/Aditya-maharshi/Trace">
-        <img src="./assets/illustrations/project-trace.svg" alt="Trace — Multi-Hop Blockchain Wallet Graph &amp; AML" width="100%" />
+        <img src="./assets/illustrations/project-trace.svg" alt="PRJ.02 // TRACE — Multi-Hop Blockchain Wallet Graph &amp; AML" width="100%" />
       </a>
     </td>
     <td width="48%" valign="middle">
@@ -87,7 +87,7 @@
   <tr>
     <td width="52%" valign="middle">
       <a href="https://github.com/Aditya-maharshi/IML-mini-project">
-        <img src="./assets/illustrations/project-iml.svg" alt="IML-mini-project — Leave-Generator-Out ROC-AUC Benchmark" width="100%" />
+        <img src="./assets/illustrations/project-iml.svg" alt="PRJ.03 // IML — Leave-Generator-Out ROC-AUC Benchmark" width="100%" />
       </a>
     </td>
     <td width="48%" valign="middle">
@@ -103,7 +103,7 @@
   <img src="./assets/animations/divider-pulse.svg" alt="" width="100%" />
 </p>
 
-### GitHub Telemetry & Activity
+### `04 // TELEMETRY`
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aditya-maharshi&theme=github_dark" alt="GitHub Profile Details" width="100%" />
@@ -112,11 +112,11 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aditya-maharshi&theme=github_dark" alt="Repositories per Language" height="170" />
   &nbsp;
-  <img src="https://streak-stats.demolab.com?user=Aditya-maharshi&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF&sideLabels=E6EDF3&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&border=30363D" alt="GitHub Streak" height="170" />
+  <img src="https://streak-stats.demolab.com?user=Aditya-maharshi&background=0D1117&ring=58A6FF&fire=FF4D6D&currStreakLabel=58A6FF&sideLabels=E6EDF3&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&border=262D3A" alt="GitHub Streak" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya-maharshi&bg_color=0D1117&color=E6EDF3&line=58A6FF&point=BC8CFF&area=true&area_color=58A6FF&hide_border=false&border_color=30363D" alt="GitHub Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya-maharshi&bg_color=0D1117&color=E6EDF3&line=58A6FF&point=FF4D6D&area=true&area_color=58A6FF&hide_border=false&border_color=262D3A" alt="GitHub Contribution Activity Graph" width="100%" />
 </p>
 
 <p align="center">
@@ -127,7 +127,7 @@
   <img src="./assets/animations/divider-pulse.svg" alt="" width="100%" />
 </p>
 
-### Connect
+### `05 // CONNECT`
 
 - **GitHub:** [github.com/Aditya-maharshi](https://github.com/Aditya-maharshi)
 <!-- - **LinkedIn:** [Add your LinkedIn URL here] -->
@@ -137,5 +137,5 @@
 <br />
 
 <p align="center">
-  <img src="./assets/banners/footer-cinematic.svg" alt="Building intelligent systems, reliable backends, and software that solves real problems." width="100%" />
+  <img src="./assets/banners/footer-cinematic.svg" alt="Aditya Maharshi — Sumi Horizon Footer" width="100%" />
 </p>
