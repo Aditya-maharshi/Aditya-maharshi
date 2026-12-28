@@ -55,7 +55,7 @@
 
 <p align="center">
   <a href="https://trace-web-blush.vercel.app">
-    <img src="https://img.shields.io/badge/TRACE_LIVE_DEMO-trace--web--blush.vercel.app-00F0FF?style=flat-square&labelColor=07090F" alt="Trace Live Demo" />
+    <img src="https://img.shields.io/badge/TRACE_LIVE_DEMO-trace--web--blush.vercel.app-0E4B68?style=flat-square&labelColor=07090F" alt="Trace Live Demo" />
   </a>
 </p>
 

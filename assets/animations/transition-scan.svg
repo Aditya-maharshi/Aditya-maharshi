@@ -8,6 +8,9 @@
     </linearGradient>
   </defs>
 
+  <!-- Dark Canvas Background -->
+  <rect width="1200" height="18" rx="4" fill="#07090F"/>
+
   <!-- Base Hairline & End Ticks -->
   <line x1="16" y1="9" x2="1184" y2="9" stroke="#262D3A" stroke-width="1"/>
   <path d="M 16 4 L 16 14" stroke="#58A6FF" stroke-width="1.2" opacity="0.8"/>
