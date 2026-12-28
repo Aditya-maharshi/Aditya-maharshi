@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="50" viewBox="0 0 1200 50" fill="none" role="img" aria-label="03 // ACTIVE OPERATIONS">
+  <defs>
+    <linearGradient id="opsScan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#FF2E97" stop-opacity="0.95"/>
+      <stop offset="88%" stop-color="#F5D300" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F5D300" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="opsGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1B2230" stroke-opacity="0.55" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="49" rx="8" fill="#07090F" stroke="#1B2230"/>
+  <rect x="1" y="1" width="1198" height="48" rx="8" fill="url(#opsGrid)"/>
+
+  <!-- Corner Brackets -->
+  <g stroke="#00F0FF" stroke-width="1.5" opacity="0.9">
+    <path d="M 10 20 L 10 10 L 22 10"/>
+    <path d="M 1178 10 L 1190 10 L 1190 20"/>
+    <path d="M 10 30 L 10 40 L 22 40"/>
+    <path d="M 1178 40 L 1190 40 L 1190 30"/>
+  </g>
+
+  <!-- Live Pulse Beacon -->
+  <rect x="26" y="19" width="8" height="8" rx="1.5" fill="#F5D300">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Title & Right Metadata -->
+  <text x="46" y="29" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2">03 // ACTIVE OPERATIONS · 稼働作戦</text>
+  <text x="1172" y="28" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">DEPLOYED &amp; VERIFIED SYSTEMS // 03</text>
+
+  <!-- Bottom Animated Scan Accent -->
+  <line x1="20" y1="44" x2="1180" y2="44" stroke="#1B2230" stroke-width="1"/>
+  <rect x="-260" y="43" width="260" height="2.2" rx="1" fill="url(#opsScan)">
+    <animate attributeName="x" values="-260;1200" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

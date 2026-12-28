@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none" role="img" aria-label="OP.03 // BENCHMARK · IML-mini-project — Leave-Generator-Out AI text detection benchmark">
+  <defs>
+    <linearGradient id="ciBg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <pattern id="ciGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1B2230" stroke-opacity="0.55" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .ci-bert { stroke-dasharray: 240; stroke-dashoffset: 240; animation: ciDraw 3.4s ease-out infinite; }
+      .ci-tfidf { stroke-dasharray: 220; stroke-dashoffset: 220; animation: ciDraw 3.4s ease-out 0.35s infinite; }
+      @keyframes ciDraw {
+        0% { stroke-dashoffset: 240; opacity: 0.35; }
+        45%, 85% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <!-- Full-Bleed Obsidian Canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="10" fill="url(#ciBg)" stroke="#1B2230"/>
+  <rect x="1" y="1" width="1198" height="238" rx="10" fill="url(#ciGrid)"/>
+
+  <!-- Top Cyber Accent Strip -->
+  <rect x="1" y="1" width="320" height="2.5" rx="1" fill="#BC8CFF" opacity="0.85"/>
+  <rect x="321" y="1" width="140" height="2.5" rx="1" fill="#00F0FF" opacity="0.85"/>
+
+  <!-- Corner Brackets -->
+  <g stroke="#BC8CFF" stroke-width="1.5" opacity="0.9">
+    <path d="M 12 24 L 12 12 L 24 12"/>
+    <path d="M 1176 12 L 1188 12 L 1188 24"/>
+    <path d="M 12 216 L 12 228 L 24 228"/>
+    <path d="M 1176 228 L 1188 228 L 1188 216"/>
+  </g>
+
+  <!-- LEFT SCHEMATIC PANEL (0..560) -->
+  <rect x="24" y="22" width="528" height="196" rx="8" fill="#0D1117" stroke="#1B2230"/>
+  <text x="40" y="44" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">OP.03 // BENCHMARK · 検証</text>
+  <text x="536" y="44" text-anchor="end" fill="#8B949E" font-family="ui-monospace, monospace" font-size="10">LOGO 3-FOLD · ROC-AUC</text>
+  <line x1="40" y1="54" x2="536" y2="54" stroke="#1B2230" stroke-width="0.9"/>
+
+  <!-- Left Sub-Panel: 3-Fold Matrix -->
+  <g transform="translate(40, 68)">
+    <text x="0" y="12" fill="#8B949E" font-family="ui-monospace, monospace" font-size="9" font-weight="600" letter-spacing="0.8">LEAVE-GENERATOR-OUT</text>
+
+    <text x="0" y="38" fill="#8B949E" font-family="ui-monospace, monospace" font-size="9">F1</text>
+    <rect x="22" y="26" width="66" height="18" rx="3" fill="#07090F" stroke="#FF2E97" stroke-width="1.2"/>
+    <text x="55" y="38" text-anchor="middle" fill="#FF2E97" font-family="ui-monospace, monospace" font-size="8" font-weight="700">TEST G1</text>
+    <rect x="94" y="26" width="66" height="18" rx="3" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="127" y="38" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, monospace" font-size="8">TRAIN G2</text>
+    <rect x="166" y="26" width="66" height="18" rx="3" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="199" y="38" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, monospace" font-size="8">TRAIN G3</text>
+
+    <text x="0" y="68" fill="#8B949E" font-family="ui-monospace, monospace" font-size="9">F2</text>
+    <rect x="22" y="56" width="66" height="18" rx="3" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="55" y="68" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, monospace" font-size="8">TRAIN G1</text>
+    <rect x="94" y="56" width="66" height="18" rx="3" fill="#07090F" stroke="#FF2E97" stroke-width="1.2"/>
+    <text x="127" y="68" text-anchor="middle" fill="#FF2E97" font-family="ui-monospace, monospace" font-size="8" font-weight="700">TEST G2</text>
+    <rect x="166" y="56" width="66" height="18" rx="3" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="199" y="68" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, monospace" font-size="8">TRAIN G3</text>
+
+    <text x="0" y="98" fill="#8B949E" font-family="ui-monospace, monospace" font-size="9">F3</text>
+    <rect x="22" y="86" width="66" height="18" rx="3" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="55" y="98" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, monospace" font-size="8">TRAIN G1</text>
+    <rect x="94" y="86" width="66" height="18" rx="3" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="127" y="98" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, monospace" font-size="8">TRAIN G2</text>
+    <rect x="166" y="86" width="66" height="18" rx="3" fill="#07090F" stroke="#FF2E97" stroke-width="1.2"/>
+    <text x="199" y="98" text-anchor="middle" fill="#FF2E97" font-family="ui-monospace, monospace" font-size="8" font-weight="700">TEST G3</text>
+
+    <text x="0" y="128" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">OOD GENERATOR GENERALIZATION</text>
+  </g>
+
+  <line x1="292" y1="68" x2="292" y2="202" stroke="#1B2230" stroke-width="0.9"/>
+
+  <!-- Right Sub-Panel: ROC-AUC Plot -->
+  <g transform="translate(310, 68)">
+    <text x="0" y="12" fill="#8B949E" font-family="ui-monospace, monospace" font-size="9" font-weight="600" letter-spacing="0.8">ROC-AUC CURVE</text>
+    <rect x="18" y="22" width="206" height="92" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <line x1="18" y1="114" x2="224" y2="22" stroke="#1B2230" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M 18 114 C 24 42, 48 26, 224 22" stroke="#00F0FF" stroke-width="2.2" fill="none" class="ci-bert"/>
+    <path d="M 18 114 C 48 72, 102 42, 224 22" stroke="#FF2E97" stroke-width="1.8" fill="none" class="ci-tfidf"/>
+
+    <text x="12" y="28" text-anchor="end" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8">1.0</text>
+    <text x="12" y="114" text-anchor="end" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8">0.0</text>
+    <text x="121" y="128" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8">FALSE POSITIVE RATE</text>
+
+    <line x1="126" y1="82" x2="140" y2="82" stroke="#00F0FF" stroke-width="2"/>
+    <text x="146" y="85" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="8.5">BERT</text>
+    <line x1="126" y1="98" x2="140" y2="98" stroke="#FF2E97" stroke-width="2"/>
+    <text x="146" y="101" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="8.5">TF-IDF + LR</text>
+  </g>
+
+  <!-- RIGHT CONTENT PANEL (580..1170) -->
+  <g transform="translate(580, 24)">
+    <!-- Status Pill -->
+    <rect x="0" y="0" width="214" height="26" rx="4" fill="#0D1117" stroke="#BC8CFF" stroke-opacity="0.8"/>
+    <circle cx="14" cy="13" r="3.5" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="26" y="17" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">BENCHMARK // LOGO-NLP</text>
+
+    <!-- Title -->
+    <text x="0" y="64" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="0.4">IML-mini-project</text>
+
+    <!-- Concise 2-Line Description -->
+    <text x="0" y="92" fill="#E6EDF3" opacity="0.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Leave-Generator-Out AI-generated text detection benchmark comparing TF-IDF</text>
+    <text x="0" y="112" fill="#E6EDF3" opacity="0.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">+ Logistic Regression against fine-tuned BERT across unseen LLM families.</text>
+
+    <!-- Stack Chips -->
+    <g transform="translate(0, 128)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="72" height="24" rx="4" fill="#0D1117" stroke="#00F0FF" stroke-opacity="0.6"/>
+      <text x="36" y="16" text-anchor="middle" fill="#00F0FF">Python</text>
+
+      <rect x="80" y="0" width="76" height="24" rx="4" fill="#0D1117" stroke="#FF2E97" stroke-opacity="0.6"/>
+      <text x="118" y="16" text-anchor="middle" fill="#FF2E97">PyTorch</text>
+
+      <rect x="164" y="0" width="112" height="24" rx="4" fill="#0D1117" stroke="#BC8CFF" stroke-opacity="0.6"/>
+      <text x="220" y="16" text-anchor="middle" fill="#BC8CFF">Hugging Face</text>
+
+      <rect x="284" y="0" width="106" height="24" rx="4" fill="#0D1117" stroke="#1B2230"/>
+      <text x="337" y="16" text-anchor="middle" fill="#E6EDF3">scikit-learn</text>
+    </g>
+
+    <!-- Callout Footer -->
+    <line x1="0" y1="168" x2="588" y2="168" stroke="#1B2230" stroke-width="0.9"/>
+    <text x="0" y="190" fill="#8B949E" font-family="ui-monospace, monospace" font-size="11.5">github.com/Aditya-maharshi/IML-mini-project</text>
+    <rect x="412" y="174" width="176" height="24" rx="4" fill="#0D1117" stroke="#BC8CFF" stroke-opacity="0.8"/>
+    <text x="500" y="190" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">INSPECT REPOSITORY ↗</text>
+  </g>
+</svg>

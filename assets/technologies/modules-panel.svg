@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="02 // SYSTEM MODULES — Core Runtime, AI Engine &amp; Exploration Queue">
+  <defs>
+    <linearGradient id="mpSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#00F0FF" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#FF2E97" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F5D300" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="mpGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#111622" stroke-width="0.8"/>
+    </pattern>
+    <clipPath id="mpClip"><rect width="1200" height="310" rx="10"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#mpClip)">
+    <rect width="1200" height="310" fill="#07090F"/>
+    <rect width="1200" height="310" fill="url(#mpGrid)"/>
+    <!-- Header strip -->
+    <rect x="0" y="0" width="1200" height="48" fill="#0D1117"/>
+    <line x1="0" y1="48" x2="1200" y2="48" stroke="#1B2230" stroke-width="1"/>
+    <rect x="-260" y="47" width="260" height="2" fill="url(#mpSweep)">
+      <animate attributeName="x" from="-260" to="1200" dur="5.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="9.25" fill="none" stroke="#1B2230" stroke-width="1.2"/>
+  <path d="M 14 26 L 14 14 L 26 14 M 1174 14 L 1186 14 L 1186 26 M 14 284 L 14 296 L 26 296 M 1174 296 L 1186 296 L 1186 284" fill="none" stroke="#00F0FF" stroke-width="1.2" opacity="0.75"/>
+
+  <!-- Header text -->
+  <rect x="26" y="15" width="4" height="18" rx="1.5" fill="#00F0FF"/>
+  <text x="42" y="29" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2">02 // SYSTEM MODULES</text>
+  <text x="274" y="29" fill="#8B949E" font-family="'Yu Gothic UI', 'Hiragino Sans', sans-serif" font-size="13" letter-spacing="2">· モジュール</text>
+  <text x="1174" y="28" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">CORE.RUNTIME // AI.ENGINE // EXPLORATION</text>
+
+  <!-- LEFT PANEL (20..590): CORE.RUNTIME -->
+  <rect x="20" y="64" width="570" height="228" rx="7" fill="#0D1117" stroke="#1B2230"/>
+  <circle cx="38" cy="84" r="3.5" fill="#00F0FF">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="50" y="88" fill="#00F0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">CORE.RUNTIME // WORKING STACK</text>
+
+  <!-- Languages row -->
+  <text x="36" y="114" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">LANGUAGES</text>
+  <g transform="translate(36, 122)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="96" height="28" rx="4" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="48" y="18" text-anchor="middle" fill="#E6EDF3">Rust</text>
+    <rect x="106" y="0" width="106" height="28" rx="4" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="159" y="18" text-anchor="middle" fill="#E6EDF3">Python</text>
+    <rect x="222" y="0" width="132" height="28" rx="4" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.7"/>
+    <text x="288" y="18" text-anchor="middle" fill="#E6EDF3">TypeScript</text>
+    <rect x="364" y="0" width="132" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="430" y="18" text-anchor="middle" fill="#E6EDF3">JavaScript</text>
+  </g>
+
+  <!-- Backend row -->
+  <text x="36" y="174" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">BACKEND &amp; FRAMEWORKS</text>
+  <g transform="translate(36, 182)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="96" height="28" rx="4" fill="#07090F" stroke="#FF2E97" stroke-opacity="0.7"/>
+    <text x="48" y="18" text-anchor="middle" fill="#E6EDF3">Axum</text>
+    <rect x="106" y="0" width="112" height="28" rx="4" fill="#07090F" stroke="#FF2E97" stroke-opacity="0.7"/>
+    <text x="162" y="18" text-anchor="middle" fill="#E6EDF3">FastAPI</text>
+    <rect x="228" y="0" width="112" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="284" y="18" text-anchor="middle" fill="#E6EDF3">Node.js</text>
+    <rect x="350" y="0" width="112" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="406" y="18" text-anchor="middle" fill="#E6EDF3">Next.js</text>
+  </g>
+
+  <!-- Data & Infra row -->
+  <text x="36" y="234" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">DATA &amp; INFRASTRUCTURE</text>
+  <g transform="translate(36, 242)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="106" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="53" y="18" text-anchor="middle" fill="#E6EDF3">PostgreSQL</text>
+    <rect x="114" y="0" width="70" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="149" y="18" text-anchor="middle" fill="#E6EDF3">Redis</text>
+    <rect x="192" y="0" width="76" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="230" y="18" text-anchor="middle" fill="#E6EDF3">Docker</text>
+    <rect x="276" y="0" width="68" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="310" y="18" text-anchor="middle" fill="#E6EDF3">Linux</text>
+    <rect x="352" y="0" width="54" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="379" y="18" text-anchor="middle" fill="#E6EDF3">Git</text>
+    <rect x="414" y="0" width="122" height="28" rx="4" fill="#07090F" stroke="#1B2230"/>
+    <text x="475" y="18" text-anchor="middle" fill="#E6EDF3">GitHub Actions</text>
+  </g>
+
+  <!-- RIGHT PANEL (610..1180): AI.ENGINE + EXPLORATION.QUEUE -->
+  <rect x="610" y="64" width="570" height="228" rx="7" fill="#0D1117" stroke="#1B2230"/>
+
+  <!-- AI.ENGINE -->
+  <circle cx="628" cy="84" r="3.5" fill="#FF2E97">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="640" y="88" fill="#FF2E97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">AI.ENGINE // AGENTIC &amp; ML CORE</text>
+
+  <g transform="translate(626, 106)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="120" height="32" rx="4" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.75"/>
+    <text x="60" y="20" text-anchor="middle" fill="#E6EDF3">LLM APIs</text>
+    <rect x="130" y="0" width="126" height="32" rx="4" fill="#07090F" stroke="#FF2E97" stroke-opacity="0.75"/>
+    <text x="193" y="20" text-anchor="middle" fill="#E6EDF3">AI Agents</text>
+    <rect x="266" y="0" width="94" height="32" rx="4" fill="#07090F" stroke="#F5D300" stroke-opacity="0.75"/>
+    <text x="313" y="20" text-anchor="middle" fill="#E6EDF3">MCP</text>
+    <rect x="370" y="0" width="120" height="32" rx="4" fill="#07090F" stroke="#BC8CFF" stroke-opacity="0.75"/>
+    <text x="430" y="20" text-anchor="middle" fill="#E6EDF3">PyTorch</text>
+  </g>
+
+  <line x1="626" y1="164" x2="1164" y2="164" stroke="#1B2230" stroke-width="1"/>
+
+  <!-- EXPLORATION.QUEUE -->
+  <circle cx="628" cy="188" r="3.5" fill="#F5D300">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="640" y="192" fill="#F5D300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">EXPLORATION.QUEUE // EXPANDING</text>
+
+  <g transform="translate(626, 210)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="116" height="32" rx="4" fill="#07090F" stroke="#1B2230" stroke-dasharray="4 3"/>
+    <text x="58" y="20" text-anchor="middle" fill="#E6EDF3">Express</text>
+    <rect x="126" y="0" width="120" height="32" rx="4" fill="#07090F" stroke="#1B2230" stroke-dasharray="4 3"/>
+    <text x="186" y="20" text-anchor="middle" fill="#E6EDF3">MongoDB</text>
+    <rect x="256" y="0" width="96" height="32" rx="4" fill="#07090F" stroke="#F5D300" stroke-opacity="0.55" stroke-dasharray="4 3"/>
+    <text x="304" y="20" text-anchor="middle" fill="#E6EDF3">RAG</text>
+    <rect x="362" y="0" width="136" height="32" rx="4" fill="#07090F" stroke="#00F0FF" stroke-opacity="0.55" stroke-dasharray="4 3"/>
+    <text x="430" y="20" text-anchor="middle" fill="#E6EDF3">LangGraph</text>
+  </g>
+
+  <text x="626" y="272" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SOLID BORDER = PRODUCTION WORKING STACK · DASHED = ACTIVE EXPLORATION</text>
+</svg>

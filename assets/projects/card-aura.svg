@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" fill="none" role="img" aria-label="OP.01 // FLAGSHIP · aura — Real-time multi-speaker voice AI room">
+  <defs>
+    <linearGradient id="caBg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="60%" stop-color="#0A0E17"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="caGlowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="caGlowMag" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF2E97" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FF2E97" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="caGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1B2230" stroke-opacity="0.55" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .ca-flow { stroke-dasharray: 6 6; animation: caDash 1.8s linear infinite; }
+      .ca-flow2 { stroke-dasharray: 5 7; animation: caDash 2.2s linear infinite; }
+      @keyframes caDash { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+
+  <!-- Full-Bleed Obsidian Canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="10" fill="url(#caBg)" stroke="#1B2230"/>
+  <rect x="1" y="1" width="1198" height="248" rx="10" fill="url(#caGrid)"/>
+  <circle cx="320" cy="135" r="115" fill="url(#caGlowCyan)"/>
+  <circle cx="490" cy="135" r="95" fill="url(#caGlowMag)"/>
+
+  <!-- Top Cyber Accent Strip -->
+  <rect x="1" y="1" width="380" height="2.5" rx="1" fill="#00F0FF" opacity="0.85"/>
+  <rect x="381" y="1" width="140" height="2.5" rx="1" fill="#F5D300" opacity="0.85"/>
+
+  <!-- Corner Brackets -->
+  <g stroke="#00F0FF" stroke-width="1.5" opacity="0.9">
+    <path d="M 12 24 L 12 12 L 24 12"/>
+    <path d="M 1176 12 L 1188 12 L 1188 24"/>
+    <path d="M 12 226 L 12 238 L 24 238"/>
+    <path d="M 1176 238 L 1188 238 L 1188 226"/>
+  </g>
+
+  <!-- LEFT SCHEMATIC PANEL (0..560) -->
+  <rect x="24" y="22" width="528" height="206" rx="8" fill="#0D1117" stroke="#1B2230"/>
+  <text x="40" y="44" fill="#00F0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">OP.01 // FLAGSHIP · 音声AI</text>
+  <text x="536" y="44" text-anchor="end" fill="#8B949E" font-family="ui-monospace, monospace" font-size="10">WEBRTC + RUST CORE</text>
+  <line x1="40" y1="54" x2="536" y2="54" stroke="#1B2230" stroke-width="0.9"/>
+
+  <!-- Stage 1: Multi-Speaker WebRTC Waveforms -->
+  <g transform="translate(38, 72)">
+    <rect x="0" y="0" width="122" height="120" rx="6" fill="#07090F" stroke="#1B2230"/>
+    <text x="10" y="19" fill="#58A6FF" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">WEBRTC IN</text>
+    <g transform="translate(14, 34)">
+      <rect x="0" y="22" width="5" height="18" rx="2" fill="#00F0FF">
+        <animate attributeName="height" values="14;40;18;32;14" dur="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="24;11;22;15;24" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="11" y="12" width="5" height="38" rx="2" fill="#58A6FF">
+        <animate attributeName="height" values="36;16;46;20;36" dur="1.3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="13;23;8;21;13" dur="1.3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="22" y="18" width="5" height="26" rx="2" fill="#FF2E97">
+        <animate attributeName="height" values="24;44;14;34;24" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="19;9;24;14;19" dur="1.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="33" y="10" width="5" height="42" rx="2" fill="#00F0FF">
+        <animate attributeName="height" values="42;18;36;48;42" dur="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="10;22;13;7;10" dur="1.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="44" y="20" width="5" height="22" rx="2" fill="#F5D300">
+        <animate attributeName="height" values="20;38;16;42;20" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="21;12;23;10;21" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="55" y="14" width="5" height="34" rx="2" fill="#58A6FF">
+        <animate attributeName="height" values="32;14;42;22;32" dur="1.35s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="15;24;10;20;15" dur="1.35s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="66" y="22" width="5" height="18" rx="2" fill="#FF2E97">
+        <animate attributeName="height" values="18;36;22;30;18" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="22;13;20;16;22" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="77" y="16" width="5" height="30" rx="2" fill="#00F0FF">
+        <animate attributeName="height" values="28;16;40;18;28" dur="1.45s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="17;23;11;22;17" dur="1.45s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="88" y="24" width="5" height="14" rx="2" fill="#8B949E">
+        <animate attributeName="height" values="14;28;14;22;14" dur="1.55s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="24;17;24;20;24" dur="1.55s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="10" y="108" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">LIVEKIT SFU</text>
+  </g>
+
+  <!-- Flow 1 -> Core -->
+  <line x1="160" y1="132" x2="218" y2="132" stroke="#00F0FF" stroke-width="1.6" class="ca-flow"/>
+  <circle cx="160" cy="132" r="3" fill="#00F0FF">
+    <animate attributeName="cx" values="160;218" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 2: Rust Voice Agent Core -->
+  <g transform="translate(274, 132)">
+    <circle cx="0" cy="0" r="54" fill="#07090F" stroke="#1B2230" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#00F0FF" stroke-width="1.4" stroke-dasharray="10 6" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#FF2E97" stroke-width="1.2" opacity="0.75">
+      <animate attributeName="r" values="32;42;32" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="29" fill="#0D1117" stroke="#58A6FF" stroke-width="1.5"/>
+    <text x="0" y="-3" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="11" font-weight="700">RUST</text>
+    <text x="0" y="11" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, monospace" font-size="8.5" font-weight="600">AXUM</text>
+    <text x="0" y="72" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, monospace" font-size="9">VOICE AGENT CORE</text>
+  </g>
+
+  <!-- Flow Core -> Deepgram & Gemini -->
+  <path d="M 328 118 C 352 118, 358 98, 386 98" stroke="#00F0FF" stroke-width="1.5" fill="none" class="ca-flow"/>
+  <path d="M 328 146 C 352 146, 358 166, 386 166" stroke="#FF2E97" stroke-width="1.5" fill="none" class="ca-flow2"/>
+
+  <!-- Stage 3: Deepgram & Gemini -->
+  <g transform="translate(386, 72)">
+    <rect x="0" y="0" width="150" height="52" rx="6" fill="#07090F" stroke="#1B2230"/>
+    <rect x="0" y="10" width="3" height="32" rx="1.5" fill="#00F0FF"/>
+    <text x="12" y="23" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">DEEPGRAM STT</text>
+    <text x="12" y="39" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">Streaming Diarization</text>
+    <circle cx="136" cy="18" r="3" fill="#00F0FF">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(386, 140)">
+    <rect x="0" y="0" width="150" height="52" rx="6" fill="#07090F" stroke="#1B2230"/>
+    <rect x="0" y="10" width="3" height="32" rx="1.5" fill="#FF2E97"/>
+    <text x="12" y="23" fill="#E6EDF3" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">GEMINI + TTS</text>
+    <text x="12" y="39" fill="#8B949E" font-family="ui-monospace, monospace" font-size="8.5">Low-Latency Synthesis</text>
+    <circle cx="136" cy="18" r="3" fill="#FF2E97">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- RIGHT CONTENT PANEL (580..1170) -->
+  <g transform="translate(580, 26)">
+    <!-- Status Pill -->
+    <rect x="0" y="0" width="218" height="26" rx="4" fill="#0D1117" stroke="#F5D300" stroke-opacity="0.75"/>
+    <circle cx="14" cy="13" r="3.5" fill="#F5D300">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="26" y="17" fill="#F5D300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ACTIVE // RUST + LIVEKIT</text>
+
+    <!-- Title -->
+    <text x="0" y="66" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="0.5">aura</text>
+    <text x="86" y="64" fill="#8B949E" font-family="ui-monospace, monospace" font-size="12">FLAGSHIP MISSION</text>
+
+    <!-- Concise 2-Line Description -->
+    <text x="0" y="96" fill="#E6EDF3" opacity="0.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Real-time multi-speaker voice AI room with Rust Axum/Tokio backend, LiveKit</text>
+    <text x="0" y="116" fill="#E6EDF3" opacity="0.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">WebRTC routing, Deepgram STT, Gemini LLM, PostgreSQL, and Next.js frontend.</text>
+
+    <!-- Dark Bordered Stack Chips -->
+    <g transform="translate(0, 134)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="56" height="24" rx="4" fill="#0D1117" stroke="#00F0FF" stroke-opacity="0.6"/>
+      <text x="28" y="16" text-anchor="middle" fill="#00F0FF">Rust</text>
+
+      <rect x="64" y="0" width="56" height="24" rx="4" fill="#0D1117" stroke="#1B2230"/>
+      <text x="92" y="16" text-anchor="middle" fill="#E6EDF3">Axum</text>
+
+      <rect x="128" y="0" width="76" height="24" rx="4" fill="#0D1117" stroke="#1B2230"/>
+      <text x="166" y="16" text-anchor="middle" fill="#E6EDF3">LiveKit</text>
+
+      <rect x="212" y="0" width="84" height="24" rx="4" fill="#0D1117" stroke="#1B2230"/>
+      <text x="254" y="16" text-anchor="middle" fill="#E6EDF3">Deepgram</text>
+
+      <rect x="304" y="0" width="68" height="24" rx="4" fill="#0D1117" stroke="#FF2E97" stroke-opacity="0.6"/>
+      <text x="338" y="16" text-anchor="middle" fill="#FF2E97">Gemini</text>
+
+      <rect x="380" y="0" width="76" height="24" rx="4" fill="#0D1117" stroke="#1B2230"/>
+      <text x="418" y="16" text-anchor="middle" fill="#E6EDF3">Next.js</text>
+
+      <rect x="464" y="0" width="96" height="24" rx="4" fill="#0D1117" stroke="#1B2230"/>
+      <text x="512" y="16" text-anchor="middle" fill="#E6EDF3">PostgreSQL</text>
+    </g>
+
+    <!-- Callout Footer -->
+    <line x1="0" y1="176" x2="588" y2="176" stroke="#1B2230" stroke-width="0.9"/>
+    <text x="0" y="198" fill="#8B949E" font-family="ui-monospace, monospace" font-size="11.5">github.com/Aditya-maharshi/aura</text>
+    <rect x="412" y="182" width="176" height="24" rx="4" fill="#0D1117" stroke="#00F0FF" stroke-opacity="0.8"/>
+    <text x="500" y="198" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">INSPECT REPOSITORY ↗</text>
+  </g>
+</svg>

@@ -1,121 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Aditya Maharshi — Neo-Tokyo Systems Boot Hero">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Aditya Maharshi — Cyberfunk Neo-Tokyo Boot Hero">
   <defs>
-    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="65%" stop-color="#111722"/>
-      <stop offset="100%" stop-color="#141922"/>
+    <linearGradient id="cfSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="68%" stop-color="#0B0F1A"/>
+      <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
-    <radialGradient id="neoGlow" cx="76%" cy="46%" r="36%">
-      <stop offset="0%" stop-color="#FF4D6D" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    <radialGradient id="cfGlow" cx="77%" cy="44%" r="38%">
+      <stop offset="0%" stop-color="#FF2E97" stop-opacity="0.18"/>
+      <stop offset="48%" stop-color="#00F0FF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="horizonBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF4D6D"/>
-      <stop offset="40%" stop-color="#58A6FF"/>
-      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    <linearGradient id="cfBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E97"/>
+      <stop offset="45%" stop-color="#00F0FF"/>
+      <stop offset="80%" stop-color="#F5D300"/>
+      <stop offset="100%" stop-color="#F5D300" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#161B22" stroke-width="0.75"/>
+    <pattern id="cfGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#131926" stroke-width="0.8"/>
     </pattern>
-    <clipPath id="heroClip">
-      <rect width="1200" height="360" rx="12"/>
-    </clipPath>
-    <filter id="hGlow" x="-40%" y="-40%" width="180%" height="180%">
+    <clipPath id="cfHClip"><rect width="1200" height="360" rx="10"/></clipPath>
+    <filter id="cfGl" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="2.2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <style>
-      .rain { stroke-dasharray: 18 52; animation: rainFall 2.4s linear infinite; }
-      .rain2 { stroke-dasharray: 14 66; animation: rainFall 3.1s linear infinite; }
-      @keyframes rainFall { from { stroke-dashoffset: 140; } to { stroke-dashoffset: 0; } }
-      .glitch-c { animation: gCyan 7s infinite; }
-      .glitch-v { animation: gVerm 7s infinite; }
-      @keyframes gCyan { 0%, 92%, 100% { opacity: 0; transform: translate(0,0); } 94% { opacity: 0.55; transform: translate(-2.5px, 0); } 96% { opacity: 0; } 97.5% { opacity: 0.4; transform: translate(2px, 0); } }
-      @keyframes gVerm { 0%, 92%, 100% { opacity: 0; transform: translate(0,0); } 94.5% { opacity: 0.55; transform: translate(2.5px, 0); } 96.5% { opacity: 0; } 98% { opacity: 0.35; transform: translate(-1.5px, 0); } }
+      .r1 { stroke-dasharray: 18 52; animation: rf 2.2s linear infinite; }
+      .r2 { stroke-dasharray: 14 64; animation: rf 2.9s linear infinite; }
+      @keyframes rf { from { stroke-dashoffset: 140; } to { stroke-dashoffset: 0; } }
+      .gc { animation: gC 6.5s infinite; }
+      .gm { animation: gM 6.5s infinite; }
+      @keyframes gC { 0%, 92%, 100% { opacity: 0; transform: translate(0,0); } 94% { opacity: 0.65; transform: translate(-2.5px, 0); } 96% { opacity: 0; } 97.5% { opacity: 0.4; transform: translate(2px, 0); } }
+      @keyframes gM { 0%, 92%, 100% { opacity: 0; transform: translate(0,0); } 94.5% { opacity: 0.65; transform: translate(2.5px, 0); } 96.5% { opacity: 0; } 98% { opacity: 0.35; transform: translate(-1.5px, 0); } }
     </style>
   </defs>
 
-  <g clip-path="url(#heroClip)">
-    <rect width="1200" height="360" fill="url(#skyGrad)"/>
-    <rect width="1200" height="360" fill="url(#grid)"/>
-    <rect width="1200" height="360" fill="url(#neoGlow)"/>
+  <g clip-path="url(#cfHClip)">
+    <rect width="1200" height="360" fill="url(#cfSky)"/>
+    <rect width="1200" height="360" fill="url(#cfGrid)"/>
+    <rect width="1200" height="360" fill="url(#cfGlow)"/>
 
-    <!-- Far skyline silhouette layer -->
-    <path d="M 0 360 L 0 286 L 54 286 L 54 252 L 108 252 L 108 278 L 166 278 L 166 228 L 222 228 L 222 264 L 296 264 L 296 240 L 352 240 L 352 276 L 448 276 L 448 220 L 502 220 L 502 268 L 598 268 L 598 206 L 656 206 L 656 254 L 732 254 L 732 162 L 788 162 L 788 228 L 842 228 L 842 128 L 882 128 L 882 108 L 892 108 L 892 128 L 916 128 L 916 210 L 964 210 L 964 148 L 1028 148 L 1028 198 L 1082 198 L 1082 132 L 1138 132 L 1138 224 L 1200 224 L 1200 360 Z" fill="#10151F" stroke="#1C2331" stroke-width="0.8"/>
+    <!-- Far skyline silhouette -->
+    <path d="M 0 360 L 0 286 L 56 286 L 56 250 L 112 250 L 112 276 L 170 276 L 170 226 L 228 226 L 228 264 L 302 264 L 302 238 L 358 238 L 358 274 L 452 274 L 452 218 L 508 218 L 508 266 L 604 266 L 604 204 L 662 204 L 662 252 L 734 252 L 734 158 L 790 158 L 790 226 L 844 226 L 844 124 L 882 124 L 882 102 L 892 102 L 892 124 L 918 124 L 918 208 L 966 208 L 966 144 L 1030 144 L 1030 196 L 1084 196 L 1084 128 L 1140 128 L 1140 222 L 1200 222 L 1200 360 Z" fill="#0B0F18" stroke="#1B2230" stroke-width="0.9"/>
 
-    <!-- Near skyline silhouette layer -->
-    <path d="M 0 360 L 0 314 L 84 314 L 84 292 L 146 292 L 146 318 L 268 318 L 268 296 L 336 296 L 336 322 L 516 322 L 516 284 L 584 284 L 584 308 L 690 308 L 690 250 L 758 250 L 758 292 L 818 292 L 818 196 L 878 196 L 878 272 L 946 272 L 946 218 L 1012 218 L 1012 284 L 1068 284 L 1068 188 L 1126 188 L 1126 266 L 1200 266 L 1200 360 Z" fill="#0A0E14" stroke="#262D3A" stroke-width="0.9"/>
+    <!-- Near skyline silhouette -->
+    <path d="M 0 360 L 0 314 L 86 314 L 86 290 L 148 290 L 148 318 L 270 318 L 270 294 L 338 294 L 338 322 L 518 322 L 518 282 L 586 282 L 586 308 L 692 308 L 692 248 L 760 248 L 760 290 L 820 290 L 820 194 L 880 194 L 880 270 L 948 270 L 948 216 L 1014 216 L 1014 282 L 1070 282 L 1070 186 L 1128 186 L 1128 264 L 1200 264 L 1200 360 Z" fill="#05070C" stroke="#1B2230" stroke-width="1"/>
 
-    <!-- Glowing cyan & vermilion tower window accents -->
+    <!-- Electric Cyan, Magenta & Cyber Yellow tower window accents -->
     <g>
-      <rect x="854" y="142" width="18" height="2" fill="#58A6FF" opacity="0.8"/>
-      <rect x="854" y="152" width="12" height="2" fill="#58A6FF" opacity="0.45"/>
-      <rect x="886" y="102" width="2" height="10" fill="#FF4D6D" filter="url(#hGlow)">
-        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+      <rect x="856" y="138" width="20" height="2.4" fill="#00F0FF" opacity="0.9"/>
+      <rect x="856" y="148" width="12" height="2.2" fill="#F5D300" opacity="0.85"/>
+      <rect x="886" y="96" width="2.4" height="10" fill="#FF2E97" filter="url(#cfGl)">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="976" y="164" width="24" height="2" fill="#FF4D6D" opacity="0.75"/>
-      <rect x="976" y="174" width="16" height="2" fill="#58A6FF" opacity="0.5"/>
-      <rect x="1094" y="148" width="20" height="2" fill="#58A6FF" opacity="0.8"/>
-      <rect x="1094" y="158" width="14" height="2" fill="#BC8CFF" opacity="0.65"/>
-      <rect x="832" y="216" width="22" height="2.2" fill="#58A6FF" opacity="0.7"/>
-      <rect x="832" y="228" width="14" height="2.2" fill="#FF4D6D" opacity="0.7"/>
-      <rect x="1082" y="206" width="26" height="2.2" fill="#FF4D6D" opacity="0.75"/>
-      <rect x="1082" y="218" width="18" height="2.2" fill="#58A6FF" opacity="0.6"/>
-      <rect x="706" y="266" width="20" height="2" fill="#58A6FF" opacity="0.55"/>
+      <rect x="978" y="160" width="26" height="2.4" fill="#FF2E97" opacity="0.85"/>
+      <rect x="978" y="170" width="16" height="2.2" fill="#00F0FF" opacity="0.7"/>
+      <rect x="1096" y="144" width="22" height="2.4" fill="#00F0FF" opacity="0.9"/>
+      <rect x="1096" y="154" width="14" height="2.2" fill="#F5D300" opacity="0.85"/>
+      <rect x="834" y="212" width="24" height="2.4" fill="#00F0FF" opacity="0.8"/>
+      <rect x="834" y="224" width="14" height="2.4" fill="#FF2E97" opacity="0.85"/>
+      <rect x="1084" y="202" width="26" height="2.4" fill="#FF2E97" opacity="0.85"/>
+      <rect x="1084" y="214" width="18" height="2.4" fill="#F5D300" opacity="0.8"/>
+      <rect x="706" y="264" width="22" height="2.2" fill="#00F0FF" opacity="0.7"/>
     </g>
 
-    <!-- Diagonal animated cyber-rain streaks -->
-    <g stroke-width="0.9" opacity="0.32">
-      <line x1="210" y1="-20" x2="150" y2="380" stroke="#58A6FF" class="rain"/>
-      <line x1="420" y1="-20" x2="360" y2="380" stroke="#58A6FF" class="rain2"/>
-      <line x1="640" y1="-20" x2="580" y2="380" stroke="#BC8CFF" class="rain"/>
-      <line x1="820" y1="-20" x2="760" y2="380" stroke="#58A6FF" class="rain2"/>
-      <line x1="990" y1="-20" x2="930" y2="380" stroke="#FF4D6D" class="rain"/>
-      <line x1="1140" y1="-20" x2="1080" y2="380" stroke="#58A6FF" class="rain2"/>
+    <!-- Diagonal falling cyber-rain streaks -->
+    <g stroke-width="0.95" opacity="0.36">
+      <line x1="200" y1="-20" x2="140" y2="380" stroke="#00F0FF" class="r1"/>
+      <line x1="410" y1="-20" x2="350" y2="380" stroke="#00F0FF" class="r2"/>
+      <line x1="630" y1="-20" x2="570" y2="380" stroke="#FF2E97" class="r1"/>
+      <line x1="810" y1="-20" x2="750" y2="380" stroke="#00F0FF" class="r2"/>
+      <line x1="980" y1="-20" x2="920" y2="380" stroke="#F5D300" class="r1"/>
+      <line x1="1130" y1="-20" x2="1070" y2="380" stroke="#FF2E97" class="r2"/>
     </g>
 
-    <!-- Subtle moving CRT scanline -->
-    <rect x="0" y="-24" width="1200" height="20" fill="#58A6FF" opacity="0.035">
-      <animate attributeName="y" from="-24" to="380" dur="6.5s" repeatCount="indefinite"/>
+    <!-- Moving CRT scanline -->
+    <rect x="0" y="-24" width="1200" height="22" fill="#00F0FF" opacity="0.045">
+      <animate attributeName="y" from="-24" to="380" dur="5.8s" repeatCount="indefinite"/>
     </rect>
   </g>
 
   <!-- Outer frame + corner registration brackets -->
-  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="11.25" fill="none" stroke="#262D3A" stroke-width="1"/>
-  <path d="M 18 32 L 18 18 L 32 18 M 1168 18 L 1182 18 L 1182 32 M 18 328 L 18 342 L 32 342 M 1168 342 L 1182 342 L 1182 328" fill="none" stroke="#58A6FF" stroke-width="1.2" opacity="0.75"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="9.25" fill="none" stroke="#1B2230" stroke-width="1.2"/>
+  <path d="M 16 32 L 16 16 L 32 16 M 1168 16 L 1184 16 L 1184 32 M 16 328 L 16 344 L 32 344 M 1168 344 L 1184 344 L 1184 328" fill="none" stroke="#00F0FF" stroke-width="1.3" opacity="0.85"/>
 
   <!-- Japanese vertical & micro typography -->
-  <text x="64" y="46" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">ネオ東京 // システム工学 · NODE.01</text>
-  <text x="1152" y="54" fill="#E6EDF3" opacity="0.14" font-family="'Yu Gothic UI', 'Hiragino Sans', sans-serif" font-size="18" writing-mode="tb" letter-spacing="5">システム工学</text>
+  <text x="64" y="46" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2">ネオ東京 // システム工学 · <tspan fill="#F5D300">CYBERFUNK.01</tspan></text>
+  <text x="1152" y="54" fill="#E6EDF3" opacity="0.16" font-family="'Yu Gothic UI', 'Hiragino Sans', sans-serif" font-size="18" writing-mode="tb" letter-spacing="5">システム工学</text>
 
-  <!-- Main Title with restrained cyan/vermilion glitch pulse -->
-  <rect x="64" y="84" width="92" height="2.2" fill="url(#horizonBar)"/>
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="5">
-    <text x="64" y="148" fill="#58A6FF" class="glitch-c">ADITYA MAHARSHI</text>
-    <text x="64" y="148" fill="#FF4D6D" class="glitch-v">ADITYA MAHARSHI</text>
+  <!-- Main Title with subtle cyan/magenta glitch pulse -->
+  <rect x="64" y="82" width="120" height="2.6" fill="url(#cfBar)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="5">
+    <text x="64" y="148" fill="#00F0FF" class="gc">ADITYA MAHARSHI</text>
+    <text x="64" y="148" fill="#FF2E97" class="gm">ADITYA MAHARSHI</text>
     <text x="64" y="148" fill="#E6EDF3">ADITYA MAHARSHI</text>
   </g>
-  <text x="64" y="184" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" letter-spacing="2.2">BACKEND ENGINEERING · RUST · AI &amp; AGENTIC SYSTEMS</text>
+  <text x="64" y="186" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2.2">BACKEND ENGINEERING · <tspan fill="#00F0FF">RUST</tspan> · <tspan fill="#FF2E97">AI &amp; AGENTIC SYSTEMS</tspan></text>
 
-  <!-- Geometric vermilion AM hanko seal + animated boot sequence -->
+  <!-- Red geometric AM hanko seal + animated boot lines -->
   <g transform="translate(64, 218)">
-    <rect x="0" y="0" width="38" height="38" rx="3" fill="#141922" stroke="#FF4D6D" stroke-width="1.5"/>
-    <rect x="3.5" y="3.5" width="31" height="31" rx="1.5" fill="none" stroke="#FF4D6D" stroke-width="0.6" stroke-opacity="0.6"/>
-    <text x="19" y="24" text-anchor="middle" fill="#FF4D6D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">AM</text>
+    <rect x="0" y="0" width="40" height="40" rx="3" fill="#0D1117" stroke="#FF4D6D" stroke-width="1.6"/>
+    <rect x="3.5" y="3.5" width="33" height="33" rx="1.5" fill="none" stroke="#FF4D6D" stroke-width="0.7" stroke-opacity="0.65"/>
+    <text x="20" y="25" text-anchor="middle" fill="#FF4D6D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">AM</text>
 
-    <!-- Boot sequence lines -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1">
-      <text x="56" y="13" fill="#8B949E">[<tspan fill="#58A6FF">OK</tspan>] RUST_CORE <tspan fill="#262D3A">····</tspan> <tspan fill="#E6EDF3">READY</tspan>
-        <animate attributeName="opacity" values="0.45;1;1" keyTimes="0;0.2;1" dur="4.5s" repeatCount="indefinite"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1">
+      <text x="58" y="14" fill="#8B949E">[<tspan fill="#00F0FF">OK</tspan>] RUST_CORE <tspan fill="#1B2230">····</tspan> <tspan fill="#E6EDF3">READY</tspan>
+        <animate attributeName="opacity" values="0.5;1;1" keyTimes="0;0.2;1" dur="4.2s" repeatCount="indefinite"/>
       </text>
-      <text x="56" y="33" fill="#8B949E">[<tspan fill="#FF4D6D">OK</tspan>] AGENT_MESH <tspan fill="#262D3A">···</tspan> <tspan fill="#E6EDF3">ACTIVE</tspan>
-        <animate attributeName="opacity" values="0.45;0.45;1;1" keyTimes="0;0.25;0.45;1" dur="4.5s" repeatCount="indefinite"/>
+      <text x="58" y="35" fill="#8B949E">[<tspan fill="#FF2E97">OK</tspan>] AGENT_MESH <tspan fill="#1B2230">···</tspan> <tspan fill="#E6EDF3">ACTIVE</tspan>
+        <animate attributeName="opacity" values="0.5;0.5;1;1" keyTimes="0;0.25;0.45;1" dur="4.2s" repeatCount="indefinite"/>
       </text>
-      <text x="316" y="13" fill="#8B949E">[<tspan fill="#BC8CFF">OK</tspan>] TELEMETRY <tspan fill="#262D3A">····</tspan> <tspan fill="#E6EDF3">STREAMING</tspan>
-        <animate attributeName="opacity" values="0.45;0.45;1;1" keyTimes="0;0.5;0.7;1" dur="4.5s" repeatCount="indefinite"/>
+      <text x="328" y="14" fill="#8B949E">[<tspan fill="#F5D300">OK</tspan>] TELEMETRY <tspan fill="#1B2230">····</tspan> <tspan fill="#E6EDF3">STREAMING</tspan>
+        <animate attributeName="opacity" values="0.5;0.5;1;1" keyTimes="0;0.5;0.7;1" dur="4.2s" repeatCount="indefinite"/>
       </text>
-      <text x="316" y="33" fill="#8B949E">[<tspan fill="#58A6FF">OK</tspan>] B.TECH_CS <tspan fill="#262D3A">····</tspan> <tspan fill="#E6EDF3">DISTRIBUTED</tspan></text>
+      <text x="328" y="35" fill="#8B949E">[<tspan fill="#00F0FF">OK</tspan>] B.TECH_CS <tspan fill="#1B2230">····</tspan> <tspan fill="#E6EDF3">DISTRIBUTED</tspan></text>
     </g>
   </g>
 </svg>

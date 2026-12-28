@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Aditya Maharshi — Cyberfunk AM Monogram Avatar">
+  <defs>
+    <radialGradient id="avGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF2E97" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#00F0FF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="avFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="55%" stop-color="#FF2E97"/>
+      <stop offset="100%" stop-color="#F5D300"/>
+    </linearGradient>
+    <pattern id="avGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#111622" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" rx="48" fill="#07090F"/>
+  <rect width="512" height="512" rx="48" fill="url(#avGrid)"/>
+  <rect width="512" height="512" rx="48" fill="url(#avGlow)"/>
+
+  <!-- Outer technical frame + corner brackets -->
+  <rect x="20" y="20" width="472" height="472" rx="34" fill="none" stroke="#1B2230" stroke-width="2.5"/>
+  <path d="M 44 88 L 44 44 L 88 44 M 424 44 L 468 44 L 468 88 M 44 424 L 44 468 L 88 468 M 424 468 L 468 468 L 468 424" fill="none" stroke="#00F0FF" stroke-width="4" stroke-linecap="square"/>
+
+  <!-- Subtle rotating reticle -->
+  <g transform="translate(256, 256)">
+    <circle r="176" fill="none" stroke="url(#avFrame)" stroke-width="2.2" stroke-dasharray="60 28 16 28" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="148" fill="#0D1117" stroke="#1B2230" stroke-width="2"/>
+    <rect x="-112" y="-112" width="224" height="224" rx="18" fill="#07090F" stroke="#FF2E97" stroke-width="2.5" stroke-opacity="0.85"/>
+    <rect x="-100" y="-100" width="200" height="200" rx="12" fill="none" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Geometric AM Monogram -->
+  <text x="256" y="294" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="122" font-weight="700" letter-spacing="8">AM</text>
+
+  <!-- Accent bars & coordinates -->
+  <rect x="196" y="324" width="120" height="4" rx="2" fill="url(#avFrame)"/>
+  <text x="256" y="428" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="4">ADITYA.OS</text>
+  <text x="256" y="96" text-anchor="middle" fill="#F5D300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="4">SYS // 01</text>
+</svg>

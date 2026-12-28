@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="06 // Communication Terminal &amp; Neo-Tokyo Closing Horizon">
+  <defs>
+    <linearGradient id="ccBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="ccSw" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#00F0FF" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#FF2E97" stop-opacity="0.95"/>
+      <stop offset="88%" stop-color="#F5D300" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F5D300" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ccCl"><rect width="1200" height="220" rx="10"/></clipPath>
+    <style>
+      .cr { stroke-dasharray: 14 54; animation: crF 2.8s linear infinite; }
+      @keyframes crF { from { stroke-dashoffset: 136; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#ccCl)">
+    <rect width="1200" height="220" fill="url(#ccBg)"/>
+
+    <!-- Neo-Tokyo skyline reflection -->
+    <path d="M 0 220 L 0 176 L 90 176 L 90 156 L 158 156 L 158 180 L 278 180 L 278 160 L 352 160 L 352 184 L 522 184 L 522 168 L 682 168 L 682 184 L 854 184 L 854 154 L 930 154 L 930 176 L 1040 176 L 1040 148 L 1114 148 L 1114 172 L 1200 172 L 1200 220 Z" fill="#05070C" stroke="#1B2230" stroke-width="0.9"/>
+
+    <!-- Cyber-rain -->
+    <g stroke-width="0.85" opacity="0.28">
+      <line x1="170" y1="-10" x2="135" y2="230" stroke="#00F0FF" class="cr"/>
+      <line x1="400" y1="-10" x2="365" y2="230" stroke="#FF2E97" class="cr"/>
+      <line x1="820" y1="-10" x2="785" y2="230" stroke="#F5D300" class="cr"/>
+      <line x1="1050" y1="-10" x2="1015" y2="230" stroke="#00F0FF" class="cr"/>
+    </g>
+
+    <!-- Sweeping top scanline -->
+    <line x1="0" y1="2" x2="1200" y2="2" stroke="#1B2230" stroke-width="1"/>
+    <rect x="-340" y="1" width="340" height="2.2" fill="url(#ccSw)">
+      <animate attributeName="x" from="-340" to="1200" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Corner brackets -->
+    <path d="M 16 30 L 16 16 L 30 16 M 1170 16 L 1184 16 L 1184 30 M 16 190 L 16 204 L 30 204 M 1170 204 L 1184 204 L 1184 190" fill="none" stroke="#00F0FF" stroke-width="1.2" opacity="0.75"/>
+
+    <!-- Section tag -->
+    <text x="42" y="38" fill="#F5D300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">06 // COMMUNICATION TERMINAL</text>
+    <text x="1158" y="38" text-anchor="end" fill="#8B949E" font-family="'Yu Gothic UI', 'Hiragino Sans', sans-serif" font-size="11.5" letter-spacing="2">通信端末</text>
+
+    <!-- AM Hanko Seal -->
+    <g transform="translate(600, 68)">
+      <rect x="-20" y="-20" width="40" height="40" rx="3" fill="#0D1117" stroke="#FF4D6D" stroke-width="1.6">
+        <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="-16" y="-16" width="32" height="32" rx="1.5" fill="none" stroke="#FF4D6D" stroke-width="0.65" stroke-opacity="0.6"/>
+      <text y="5.5" text-anchor="middle" fill="#FF4D6D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">AM</text>
+    </g>
+
+    <!-- GitHub Comms Pill -->
+    <g transform="translate(410, 104)">
+      <rect width="380" height="32" rx="5" fill="#0D1117" stroke="#00F0FF" stroke-opacity="0.75" stroke-width="1.1"/>
+      <text x="190" y="20.5" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1"><tspan fill="#00F0FF">GITHUB</tspan> // github.com/Aditya-maharshi ↗</text>
+    </g>
+
+    <!-- Closing Tagline -->
+    <text x="600" y="166" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0.4">Building intelligent systems, reliable backends, and software that solves real problems.</text>
+    <text x="600" y="194" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8">END TRANSMISSION // ADITYA.OS v3.0 · NEO-TOKYO</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="9.25" fill="none" stroke="#1B2230" stroke-width="1.2"/>
+</svg>
