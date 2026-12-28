@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="48" viewBox="0 0 900 48" role="img" aria-label="Animated engineering focus terminal line">
+  <defs>
+    <clipPath id="clip1">
+      <rect x="52" y="0" width="0" height="48">
+        <animate attributeName="width" values="0;420;420;0;0" keyTimes="0;0.08;0.175;0.195;1" dur="17.5s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="52" y="0" width="0" height="48">
+        <animate attributeName="width" values="0;0;470;470;0;0" keyTimes="0;0.20;0.28;0.375;0.395;1" dur="17.5s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="52" y="0" width="0" height="48">
+        <animate attributeName="width" values="0;0;560;560;0;0" keyTimes="0;0.40;0.48;0.575;0.595;1" dur="17.5s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip4">
+      <rect x="52" y="0" width="0" height="48">
+        <animate attributeName="width" values="0;0;520;520;0;0" keyTimes="0;0.60;0.68;0.775;0.795;1" dur="17.5s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip5">
+      <rect x="52" y="0" width="0" height="48">
+        <animate attributeName="width" values="0;0;340;340;0" keyTimes="0;0.80;0.88;0.975;1" dur="17.5s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="46" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Prompt chevron -->
+  <text x="24" y="30" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">&gt;</text>
+
+  <!-- 5 smoothly revealed phrases (3.5s each, 17.5s total loop) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" fill="#E6EDF3">
+    <text x="52" y="30" clip-path="url(#clip1)">Building intelligent systems.</text>
+    <text x="52" y="30" clip-path="url(#clip2)">Engineering scalable applications.</text>
+    <text x="52" y="30" clip-path="url(#clip3)">Exploring AI and emerging technologies.</text>
+    <text x="52" y="30" clip-path="url(#clip4)">Turning ideas into working software.</text>
+    <text x="52" y="30" clip-path="url(#clip5)">Learning by building.</text>
+  </g>
+
+  <!-- Blinking cursor indicator on right side of terminal bar -->
+  <rect x="866" y="14" width="9" height="20" rx="1.5" fill="#58A6FF">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

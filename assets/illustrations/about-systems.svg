@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220" role="img" aria-label="Systems Architecture — Rust &amp; Backends, AI &amp; Agents, Distributed Data">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161B22" stroke-width="1"/>
+    </pattern>
+    <filter id="gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="360" height="220" rx="10" fill="#0D1117"/>
+  <rect width="360" height="220" rx="10" fill="url(#g)"/>
+  <rect x="1" y="1" width="358" height="218" rx="9" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Connecting edges -->
+  <g fill="none" stroke="#30363D" stroke-width="1.5">
+    <path d="M 180 58 L 88 152"/>
+    <path d="M 180 58 L 272 152"/>
+    <path d="M 88 152 L 272 152"/>
+  </g>
+
+  <!-- Flowing packet dots -->
+  <circle r="3" fill="#58A6FF" filter="url(#gl)">
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M 180 58 L 88 152"/>
+  </circle>
+  <circle r="3" fill="#BC8CFF" filter="url(#gl)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 180 58 L 272 152"/>
+  </circle>
+  <circle r="2.8" fill="#58A6FF" filter="url(#gl)">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M 88 152 L 272 152"/>
+  </circle>
+
+  <!-- Top node: Rust & Backends -->
+  <g transform="translate(180, 54)">
+    <circle r="24" fill="#58A6FF" opacity="0.12">
+      <animate attributeName="r" values="20;28;20" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.22;0.04;0.22" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-72" y="-18" width="144" height="36" rx="7" fill="#161B22" stroke="#58A6FF" stroke-width="1.3"/>
+    <text x="0" y="5" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Rust &amp; Backends</text>
+  </g>
+
+  <!-- Bottom-left node: AI & Agents -->
+  <g transform="translate(88, 156)">
+    <circle r="22" fill="#BC8CFF" opacity="0.12">
+      <animate attributeName="r" values="18;26;18" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.22;0.04;0.22" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-64" y="-18" width="128" height="36" rx="7" fill="#161B22" stroke="#BC8CFF" stroke-width="1.3"/>
+    <text x="0" y="5" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">AI &amp; Agents</text>
+  </g>
+
+  <!-- Bottom-right node: Distributed Data -->
+  <g transform="translate(272, 156)">
+    <circle r="22" fill="#58A6FF" opacity="0.12">
+      <animate attributeName="r" values="18;26;18" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.22;0.04;0.22" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-70" y="-18" width="140" height="36" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1.3"/>
+    <text x="0" y="5" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Distributed Data</text>
+  </g>
+
+  <text x="180" y="204" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SYSTEMS · ARCHITECTURE · TELEMETRY</text>
+</svg>

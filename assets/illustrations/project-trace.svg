@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="180" viewBox="0 0 540 180" role="img" aria-label="Trace — Multi-Hop Blockchain Wallet Graph Traversal Illustration">
+  <defs>
+    <pattern id="gt" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161B22" stroke-width="1"/>
+    </pattern>
+    <filter id="glt" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="540" height="180" rx="10" fill="#0D1117"/>
+  <rect width="540" height="180" rx="10" fill="url(#gt)"/>
+  <rect x="1" y="1" width="538" height="178" rx="9" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <text x="20" y="28" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">TRACE · MULTI-HOP WALLET GRAPH &amp; AML</text>
+
+  <!-- BFS Graph edges -->
+  <g stroke="#30363D" stroke-width="1.5" fill="none">
+    <line x1="72" y1="94" x2="176" y2="62"/>
+    <line x1="72" y1="94" x2="176" y2="126"/>
+    <line x1="176" y1="62" x2="294" y2="62"/>
+    <line x1="176" y1="62" x2="294" y2="118"/>
+    <line x1="176" y1="126" x2="294" y2="118"/>
+    <line x1="294" y1="62" x2="424" y2="90"/>
+    <line x1="294" y1="118" x2="424" y2="90"/>
+  </g>
+
+  <!-- Animated traversal pulses along BFS edges -->
+  <circle r="3" fill="#58A6FF" filter="url(#glt)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 72 94 L 176 62 L 294 62 L 424 90"/>
+  </circle>
+  <circle r="2.8" fill="#BC8CFF" filter="url(#glt)">
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 72 94 L 176 126 L 294 118 L 424 90"/>
+  </circle>
+
+  <!-- Hop 0: Seed wallet -->
+  <g transform="translate(72, 94)">
+    <circle r="18" fill="#161B22" stroke="#58A6FF" stroke-width="1.6"/>
+    <text y="4" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">0xA1</text>
+  </g>
+
+  <!-- Hop 1 nodes -->
+  <g transform="translate(176, 62)">
+    <circle r="15" fill="#161B22" stroke="#58A6FF" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3.6s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <text y="4" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">H1</text>
+  </g>
+  <g transform="translate(176, 126)">
+    <circle r="15" fill="#161B22" stroke="#BC8CFF" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="4.2s" begin="1.0s" repeatCount="indefinite"/>
+    </circle>
+    <text y="4" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">H1</text>
+  </g>
+
+  <!-- Hop 2 nodes -->
+  <g transform="translate(294, 62)">
+    <circle r="15" fill="#161B22" stroke="#58A6FF" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text y="4" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">H2</text>
+  </g>
+  <g transform="translate(294, 118)">
+    <circle r="15" fill="#161B22" stroke="#BC8CFF" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="4.2s" begin="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text y="4" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">H2</text>
+  </g>
+
+  <!-- AML Attribution Ring -->
+  <g transform="translate(424, 90)">
+    <circle r="34" fill="none" stroke="#BC8CFF" stroke-width="1.4" stroke-dasharray="14 8" opacity="0.7">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="24" fill="#161B22" stroke="#58A6FF" stroke-width="1.5"/>
+    <text y="-2" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">AML</text>
+    <text y="11" text-anchor="middle" fill="#BC8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">SCORE</text>
+  </g>
+
+  <text x="20" y="162" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Next.js · Vite · React · Supabase · Redis · AI Investigation</text>
+</svg>

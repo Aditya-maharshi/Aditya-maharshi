@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="Aditya Maharshi — Closing Horizon Banner">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111824"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#BC8CFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#BC8CFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="1200" height="160" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="160" fill="url(#fbg)"/>
+
+    <!-- Dual-layer gently drifting waves -->
+    <g opacity="0.16">
+      <path d="M 0 116 Q 150 94, 300 116 T 600 116 T 900 116 T 1200 116 T 1500 116 T 1800 116 L 1800 160 L 0 160 Z" fill="#58A6FF">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0.13">
+      <path d="M 0 126 Q 150 106, 300 126 T 600 126 T 900 126 T 1200 126 T 1500 126 T 1800 126 L 1800 160 L 0 160 Z" fill="#BC8CFF">
+        <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="18s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Sweeping top accent line -->
+    <line x1="0" y1="2" x2="1200" y2="2" stroke="#30363D" stroke-width="1"/>
+    <rect x="-320" y="1" width="320" height="2.5" fill="url(#sweep)">
+      <animate attributeName="x" from="-320" to="1200" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Pulsing geometric AM signature node -->
+    <g transform="translate(600, 52)">
+      <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#161B22" stroke="#58A6FF" stroke-width="1.5">
+        <animate attributeName="stroke" values="#58A6FF;#BC8CFF;#58A6FF" dur="5.5s" repeatCount="indefinite"/>
+      </polygon>
+      <text y="5" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">AM</text>
+    </g>
+
+    <!-- Closing tagline -->
+    <text x="600" y="106" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Building intelligent systems, reliable backends, and software that solves real problems.</text>
+    <text x="600" y="132" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">github.com/Aditya-maharshi</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="158" rx="11" fill="none" stroke="#30363D" stroke-width="1.5"/>
+</svg>
